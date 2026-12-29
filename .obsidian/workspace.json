@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DB2/cheat-sheets/cheatsheet-01-normalisatie.md",
+                "file": "management/tips voor management.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "cheatsheet-01-normalisatie"
+              "title": "tips voor management"
             }
           }
         ]
@@ -184,14 +187,20 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "2c1875de311b3480",
+  "active": "50d2972d5c260005",
   "lastOpenFiles": [
-    "DB2/cheat-sheets/cheatsheet-02-dml-tcl-concurrency.md",
-    "DB2/cheat-sheets/cheatsheet-03-ddl-en-storage.md",
+    "communicatie/feedback andere teams.md",
+    "management/tips voor management.md",
     "DB2/cheat-sheets/cheatsheet-01-normalisatie.md",
-    "DB2/week4 samenvatting.md",
+    "management/Tabel bedrijf.md",
+    "management/eerste les.md",
+    "management/Bedrijfsprocessen.md",
+    "communicatie/Feedback.md",
     "DB2/cheat-sheets/cheatsheet-05-catalogs-transformaties-xpath.md",
     "DB2/cheat-sheets/cheatsheet-04-optimizer-en-explain.md",
+    "DB2/cheat-sheets/cheatsheet-03-ddl-en-storage.md",
+    "DB2/cheat-sheets/cheatsheet-02-dml-tcl-concurrency.md",
+    "DB2/week4 samenvatting.md",
     "DB2/cheat-sheets",
     "DB2/Untitled.md",
     "DB2/week3 samenvatting.md",
@@ -216,9 +225,6 @@
     "cs2/theorie.md",
     "functioneel afhankelijk.md",
     "communicatie/problem statement.md",
-    "communicatie/Feedback.md",
-    "management/eerste les.md",
-    "management/Tabel bedrijf.md",
     "bedrijfsbezoek/skelet verslag bedrijfsbezoek.md",
     "management",
     "cs2",
@@ -229,9 +235,6 @@
     "bedrijfsbezoek/geen idee hoe ik dit moet noemen.md",
     "bedrijfsbezoek",
     "2026-08-04.md",
-    "assets/Recording 20260804134005.m4a",
-    "p2/Computer architecture/Samenvatting.md",
-    "p2/the company/Management Samenvatting.md",
-    "p2/the company/Management Samenvatting beter.md"
+    "assets/Recording 20260804134005.m4a"
   ]
 }
